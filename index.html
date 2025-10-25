@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gitpod</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #ECE7E5;">
+    
+
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="container-fluid">
+
+        <div class="nav-content container d-flex justify-content-between align-items-center">
+
+          <div class="nav-logo">
+            <img src="./logo.png" alt="">
+          </div>
+
+          <div class="nav-links d-none d-lg-flex d-flex gap-5">
+            <a href="">Features</a>
+            <a href="">Pricing</a>
+            <a href="">Blog</a>
+            <a href="">Docs</a>
+            <a href="">Changelog</a>
+            <a href="">We're hiring</a>
+          </div>
+
+          <div class="nav-login d-none d-lg-flex d-flex gap-3">
+            <a href=""><button>Login</button></a>
+          </div>
+
+        </div>
+
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img src="./logo.png" alt=""></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+
+          <div class="offcanvas-body">
+
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Docs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Changelog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">We're Hiring</a>
+              </li>
+
+            <div class="nav-login d-none d-lg-flex d-flex gap-3">
+                <a href=""><button>Login</button></a>
+            </div>
+
+            </ul>
+            
+          </div>
+
+        </div>
+
+      </div>
+
+    </nav>
+    <!-- navbar end -->
+
+
+    <!-- header -->
+    <div class="header">
+        <div class="container-fluid">
+            <div class="row headerrow d-flex justify-content-center align-items-center">
+
+                <div class="col-lg-6">
+
+                    <div class="head-items d-flex flex-column gap-4">
+
+                        <h1>Always <br> Ready to Code.</h1>
+                        <p>Spin up fresh, automated dev environments <br> for each task, in the cloud, in seconds.</p>
+
+                        <div class="h-try d-flex gap-2">
+                            <a href=""><button>Try Now</button></a>
+                            <p>Open a workspace. <br> Start from any Git context.</p>
+                        </div>
+
+                        <div class="h-ico d-flex gap-4">
+                            <img src="./img/ico1.png" alt="">
+                            <img src="./img/ico2.png" alt="">
+                            <img src="./img/ico3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 head-img d-flex justify-content-center align-items-center">
+                    <img src="./img/header.png" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- header end -->
+
+
+    <!-- text -->
+    <div class="big-txt">
+      <div class="container-fluid d-flex justify-content-center align-items-center text-center">
+            <div class="row d-flex justify-content-center align-items-center text-center">
+                    <h1>Select project, <br> <span>check dependencies, checkout branch, view <br> readme.txt, install tools, run build, run test,</span> <br> start coding.</h1>
+            </div>
+      </div>
+    </div>
+    <!-- text end -->
+
+
+    <!-- dev -->
+    <div class="dev">
+      <div class="container-fluid d-flex justify-content-center align-items-center gap-4">
+
+          <div class="row dev-row">
+              <div class="col-lg-6 col-md-6 d-flex flex-column justify-content-between">
+
+              <div class="dev-txt d-flex flex-column gap-4">
+                <h2>Think CI/CD for dev environments</h2>
+                <p>We invented prebuilds so application code, configuration and infrastructure can all be stored as machine-executable code in your git repositories and applied to dev environments automatically and continuously.</p>
+              </div>
+
+              <div class="dev-button d-flex gap-3">
+                <a href=""><button class="more">More on prebuilds</button></a>
+                <a href=""><button class="documentation">Documentation</button></a>
+              </div>
+
+            </div>
+
+            <div class="col-lg-6 col-md-6 dev-img d-flex justify-content-center align-items-center">
+                <img src="./img/dev.png" alt="">
+            </div>
+
+          </div>
+      
+      </div>
+    </div>
+    <!-- dev end -->
+
+
+    <div class="container-fluid text-center d-flex justify-content-center align-items-center r-txt"><h1>Remote-first. Secure by design.</h1></div>
+
+
+    <!-- remote -->
+    <div class="remote">
+        <div class="container-fluid d-flex flex-column justify-content-center align-items-center">
+
+            <div class=".container-fluid r-img d-flex justify-content-center align-items-center">
+                <img src="./img/remote.png" alt="">
+            </div>
+
+            <div class="container-fluid text-center gap-4 remoteitems d-flex flex-column justify-content-center align-items-center">
+
+                <h3>You no longer need an over-powered laptop to code, Gitpod works just as smoothly on a Chromebook or iPad. All you need is a browser. Gitpod centralizes all source code and never stores it on insecure machines and networks.</h3>
+
+                <div class="extensions d-flex justify-content-center align-items-center gap-4">
+                    <a href=""><button class="google">
+                         <img src="./img/google.png" alt=""> Chrome Extension
+                    </button></a>
+
+                    <a href=""><button class="firefox"> <img src="./img/firefox.png" alt=""> Firefox Extension</button></a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- remote end -->
+
+
+    <div class="container-fluid text-center d-flex justify-content-center align-items-center u-txt"><h1>Used by 400,000+ developers.</h1></div>
+
+
+    <!-- used -->
+    <div class="used">
+        <div class="container-fluid">
+
+            <div class="row user-c d-lg-flex gap-5">
+
+                <div class="col user-card">
+                    <h4>GitPod is incredibly cool.</h4>
+                    <p>In my opinion, this is a big step in open source software contribution. I'm excited to see where we go from here.</p>
+
+                    <div class="profile d-flex gap-4">
+
+                      <img src="./img/pfp1.png" alt="">
+
+                      <div class="profile-txt">
+                        <h4>Ben Halpern</h4>
+                        <p>Creator and Co-founder <a href="">@forem</a> and <br> <a href="">@ThePracticalDev</a></p>
+                      </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col user-card">
+                    <h4>Let's say we were overwhelmed how smooth @gitpod workspaces creation & own Docker image for workspaces worked.</h4>
+                    <p>Plus, installing @code extensions from the store and integrating @gitlab CI. That blew my mind entirely, and that is hard ;</p>
+
+                    <div class="profile d-flex gap-4">
+
+                      <img src="./img/pfp2.png" alt="">
+
+                      <div class="profile-txt">
+                        <h4>Michael Friedrich</h4>
+                        <p>Developer Evangelist <a href="">@gitlab</a></p>
+                      </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col user-card">
+                    <p>Look at any PR (pull request) in a full coding environment where you can edit, build, and test the PR code, by just prepending "gitpod.io#" to the PR URL. Super useful for reviewing/testing stuff without having to check it out locally!</p>
+
+                    <div class="profile d-flex gap-4">
+
+                      <img src="./img/pfp3.png" alt="">
+
+                      <div class="profile-txt">
+                        <h4>Julius Volz</h4>
+                        <p>Creator <a href="">@PrometheusIO</a></p>
+                      </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- used end -->
+
+
+    <!-- top sites -->
+    <div class="top-sites">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+
+            <div class="row tstop d-flex justify-content-center align-items-center gap-5">
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts1.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts2.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts3.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts4.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts5.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts6.png" alt="">
+                </div>
+            </div>
+
+            <div class="row tstop d-flex justify-content-center align-items-center gap-5">
+                <div class="col-lg-4 col-md-6 col-sm-3">
+                    <img src="./img/ts7.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts8.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts9.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts10.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts11.png" alt="">
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-none-6">
+                    <img src="./img/ts12.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- top sites end -->
+
+
+    <div class="container-fluid text-center d-flex justify-content-center align-items-center gs-txt"><h1>Get started now</h1></div>
+
+
+    <!-- get started -->
+    <div class="get-started">
+        <div class="container-fluid gs">
+            <div class="row gs-row d-lg-flex gap-5">
+
+              <div class="col gs-col d-flex flex-column gap-5">
+                  <div class="gs-text d-flex flex-column gap-2">
+                      <h2>Connect Git repository</h2>
+                      <p>Select a Git provider to start with an existing <br> project from any Git context.</p>
+                  </div>
+
+                  <div class="gs-links d-flex flex-column gap-4 justify-content-center align-items-center">
+                      <a href=""><button class="gitlab d-flex justify-content-evenly align-items-center"><img src="./img/gitlab.png" alt="">Continue with GitLab</button></a>
+                      <a href=""><button class="github d-flex justify-content-evenly align-items-center"><img src="./img/github.png" alt="">Continue with GitHub</button></a>
+                      <a href=""><button class="bitbucket d-flex justify-content-evenly align-items-center"><img src="./img/bitbucket.png" alt="">Continue with Bitbucket</button></a>
+                  </div>
+
+                  <div class="gs-end">
+                      <p>Or prefix any GitLab, GitHub or Bitbucket URL <br> with</p>
+                      <a href="https://gitpod.io/">gitpod.io/#</a>
+                  </div>
+
+              </div>
+
+              <div class="col gs-col-2 d-flex flex-column gap-2">
+                  <div class="gs-text d-flex flex-column gap-3">
+                      <h2>Launch an example workspace</h2>
+                      <p>Dive into one of our example workspaces</p>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l1.png" alt="">
+                            <p>Node or TypeScript</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l2.png" alt="">
+                            <p>Python</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l3.png" alt="">
+                            <p>Go</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l4.png" alt="">
+                            <p>Rust</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l5.png" alt="">
+                            <p>Java</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+                  <div class="gs-launch">
+                      <div class="launch d-flex justify-content-between align-items-center">
+                          <div class="l-im d-flex gap-4 align-items-center">
+                            <img src="./img/l6.png" alt="">
+                            <p>Svelte</p>
+                          </div>
+                          <a href=""><button class="lw">Launch workspace</button></a>
+                      </div>
+                  </div>
+
+              </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- get started end -->
+
+
+    <!-- footer -->
+    <div class="footer">
+        <div class="container-fluid">
+
+            <div class="row footer-row">
+
+                <div class="col-lg-3 col-md-3 col-sm-6 col-none-12 d-flex flex-column align-items-center">
+                    <ul class="footer-links">
+                        <h2>Gitpod</h2>
+                        <li><a href="">Home</a></li>
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Pricing</a></li>
+                        <li><a href="">Changelog</a></li>
+                        <li><a href="">Self-Hosted</a></li>
+                        <li><a href="">Gitpod vs GitHub</a></li>
+                        <li><a href="">Codespaces</a></li>
+                        <li><a href="">Status</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-sm-6 col-none-12 d-flex flex-column align-items-center">
+                    <ul class="footer-links">
+                        <h2>Developer</h2>
+                        <li><a href="">Getting started</a></li>
+                        <li><a href="">Screencasts</a></li>
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">Documentation</a></li>
+                        <li><a href="">Report a bug</a></li>
+                        <li><a href="">Community</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-sm-6 col-none-12 d-flex flex-column align-items-center">
+                    <ul class="footer-links">
+                        <h2>Company</h2>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Careers</a></li>
+                        <li><a href="">Contact</a></li>
+                        <li><a href="">Media Kit</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-sm-6 col-none-12 d-flex flex-column align-items-center">
+                    <ul class="footer-links">
+                        <h2>Legal</h2>
+                        <li><a href="">Imprint</a></li>
+                        <li><a href="">Terms of Service</a></li>
+                        <li><a href="">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <hr>
+
+            </div>
+
+            <div class="copyright d-flex justify-content-evenly">
+
+                <div class="ct d-flex gap-2">
+                  <img src="./img/Vector.png" alt="">
+                  <p>Copyright © 2021 Gitpod</p>
+                </div>
+
+                <div class="ct-links d-flex gap-4">
+                    <a href=""><img src="./img/twitter.png" alt=""></a>
+                    <a href=""><img src="./img/githubf.png" alt=""></a>
+                    <a href=""><img src="./img/chat.png" alt=""></a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- footer end -->
+
+
+    <!-- coocies -->
+    <div class="cocies">
+        <div class="container-fluid cok d-flex justify-content-between">
+            <div class="coocie-txt">
+              <h3>This website uses cookies to enhance the user experience. Read our <a href="">privacy policy</a> for more info.</h3>
+            </div>
+            <div class="coocie-btn">
+                <a href=""><button>Accept Cookies</button></a>
+            </div>
+        </div>
+    </div>
+    <!-- coocies end -->
+
+
+    <script src="./bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
